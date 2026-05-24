@@ -1,0 +1,237 @@
+.testimonials {
+  padding: 7rem 4rem;
+  background: var(--charcoal);
+  position: relative;
+  overflow: hidden;
+}
+
+.testimonials::after {
+  content: '❝';
+  position: absolute;
+  bottom: -10%;
+  right: -2%;
+  font-size: 30rem;
+  color: rgba(255,255,255,0.015);
+  font-family: Georgia, serif;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.inner {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.header {
+  margin-bottom: 3rem;
+}
+
+.featured {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 4px;
+  padding: 3rem;
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+
+.quoteIcon {
+  font-family: var(--font-display);
+  font-size: 5rem;
+  line-height: 0.5;
+  color: var(--orange-vivid);
+  opacity: 0.4;
+  margin-bottom: 0.5rem;
+}
+
+.quoteText {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  line-height: 1.7;
+  color: var(--cream);
+  font-style: italic;
+  font-weight: 400;
+  margin-bottom: 2rem;
+}
+
+.reviewer {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--orange-vivid);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  flex-shrink: 0;
+}
+
+.reviewerName {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--cream);
+  margin-bottom: 0.15rem;
+}
+
+.reviewerEvent {
+  font-size: 0.78rem;
+  color: rgba(255,251,242,0.45);
+  margin-bottom: 0.3rem;
+}
+
+.stars {
+  color: var(--orange-warm);
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  position: absolute;
+  bottom: 2rem;
+  right: 2rem;
+}
+
+.ctrl {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.15);
+  color: var(--cream);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  transition: var(--transition);
+  cursor: pointer;
+  background: transparent;
+}
+
+.ctrl:hover {
+  background: var(--orange-vivid);
+  border-color: var(--orange-vivid);
+}
+
+.dots {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.2);
+  transition: var(--transition);
+  cursor: pointer;
+  border: none;
+}
+
+.dotActive {
+  background: var(--orange-vivid);
+  width: 20px;
+  border-radius: 3px;
+}
+
+/* Strip */
+.strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+}
+
+.stripCard {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.05);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: var(--transition);
+  text-align: left;
+}
+
+.stripCard:hover {
+  background: rgba(255,255,255,0.06);
+}
+
+.stripActive {
+  border-color: var(--orange-vivid) !important;
+  background: rgba(232,93,4,0.08) !important;
+}
+
+.stripAvatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--orange-deep);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.stripInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  overflow: hidden;
+}
+
+.stripName {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--cream);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.stripEvent {
+  font-size: 0.65rem;
+  color: rgba(255,251,242,0.35);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 768px) {
+  .testimonials {
+    padding: 5rem 1.5rem;
+  }
+
+  .featured {
+    padding: 2rem;
+    padding-bottom: 4rem;
+  }
+
+  .quoteText {
+    font-size: 1.05rem;
+  }
+
+  .strip {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .strip {
+    grid-template-columns: 1fr;
+  }
+}
